@@ -26,8 +26,8 @@ export const wedding = {
     mapsUrl: 'https://www.google.com/maps/place/indian+by+nature/data=!4m2!3m1!1s0xfc1ef4a0b169bdd:0xfaf63ce27ef23d38',
   },
 
-  /** Clôture des réponses RSVP : fin du 15 décembre 2026, heure d'Abidjan (UTC+0). Même valeur dans `api/rsvp.ts` (CLOTURE), à changer ensemble. */
-  rsvpClosesAt: '2026-12-16T00:00:00+00:00',
+  /** Clôture des réponses RSVP : fin du 31 décembre 2026, heure d'Abidjan (UTC+0). Même valeur dans `api/rsvp.ts` (CLOTURE), à changer ensemble. */
+  rsvpClosesAt: '2027-01-01T00:00:00+00:00',
 
   /** Numéro WhatsApp des mariés, chiffres seuls avec l'indicatif (ex. 2250700000000). Vide = pas de lien, le mot reste en texte. */
   contact: { whatsapp: '2250747666667' },
@@ -186,7 +186,7 @@ export const wedding = {
         fr: 'Ce soir-là, les enfants restent au chaud à la maison : nous avons choisi une célébration entre adultes, merci de votre compréhension.',
         en: "That night, the little ones stay snug at home: we've chosen an adults-only celebration, thank you for understanding.",
       },
-      deadline: { fr: 'Réponse souhaitée avant le 15 décembre 2026.', en: 'Kindly reply by December 15, 2026.' },
+      deadline: { fr: 'Réponse souhaitée avant le 31 décembre 2026.', en: 'Kindly reply by December 31, 2026.' },
       send: { fr: 'Envoyer', en: 'Send' },
       sending: { fr: 'Envoi en cours', en: 'Sending' },
       success: {
@@ -218,8 +218,8 @@ export const wedding = {
       },
       /** Affiché à la place du formulaire après `rsvpClosesAt`. */
       closed: {
-        fr: 'Les réponses sont closes depuis le 15 décembre. Pour toute question, écrivez-nous sur WhatsApp.',
-        en: 'Replies closed on December 15. For any question, message us on WhatsApp.',
+        fr: 'Les réponses sont closes depuis le 31 décembre. Pour toute question, écrivez-nous sur WhatsApp.',
+        en: 'Replies closed on December 31. For any question, message us on WhatsApp.',
       },
     },
 

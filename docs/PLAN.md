@@ -56,7 +56,7 @@ Légende : ⬜ à faire · 🟡 en cours · ✅ validée
 **Objectif** : le formulaire ajoute une ligne au Google Sheet d'Adham (ADR-0003, `CONCEPTION.md` §7).
 
 **Livrables**
-- `api/rsvp.ts` : validation, piège à robots, clôture au 15 décembre, transmission au script
+- `api/rsvp.ts` : validation, piège à robots, clôture au 31 décembre (repoussée du 15), transmission au script
 - `tools/sheets/Code.gs` : script à coller dans le Sheet, avec ses étapes d'installation — Adham le publie
 - Formulaire branché : prénom, nom, présence, message obligatoire, envoi, états chargement / merci / erreur / clos, bilingue
 - `.env.example` : `RSVP_SHEET_URL`, `RSVP_SECRET`

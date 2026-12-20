@@ -16,12 +16,12 @@
  */
 
 /**
- * Clôture des réponses : fin du 15 décembre 2026, heure d'Abidjan (UTC+0).
+ * Clôture des réponses : fin du 31 décembre 2026, heure d'Abidjan (UTC+0).
  * Même valeur que `rsvpClosesAt` dans `src/content/wedding.ts`, qui pilote
  * l'affichage ; les deux se changent ensemble. On peut encore consulter sa
  * réponse après, plus la changer.
  */
-const CLOTURE = Date.parse('2026-12-16T00:00:00+00:00')
+const CLOTURE = Date.parse('2027-01-01T00:00:00+00:00')
 
 /** Longueurs maximales, pour ne pas laisser remplir le Sheet de romans. */
 const MAX_NOM = 80
